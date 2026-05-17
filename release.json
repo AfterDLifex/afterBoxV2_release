@@ -4,7 +4,7 @@
   "pub_date": "2026-05-17T15:30:00Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/AfterDLifex/afterBoxV2_release/releases/download/v2.0.0/Todo-Tracker_2.0.0_x64-setup.exe",
+      "url": "https://github.com/AfterDLifex/afterBoxV2_release/releases/download/v2.0.0/Afterbox_2.0.0_x64-setup.exe",
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbElTVDQyM3hrUUpmQjhSSm9LN2NqSk1VbFc1WWJKRkI3NWhjek80S0hUUy9mM1puYzdhQnVKaTZDSWYzcHdqUDZHNGoreE9BQ0pYd29Ba2xCYjNQWGhRQ0hWbnFzZ3dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzc5MDIyNTUwCWZpbGU6QWZ0ZXJib3hfMi4wLjBfeDY0LXNldHVwLmV4ZQpjQmJZM0lXeGJPSThlZVI5Q2I3S0dBd3duVDF6dWRTbGtZa3lmeGJBZlBBOEFCVUJCRnhPZUdqVVNZK2ZNU1ZSM2FZTElmWW1Cd0x2Ykx0UHpJbXBDUT09Cg=="
     }
   }
