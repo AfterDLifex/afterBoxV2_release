@@ -1,11 +1,11 @@
 {
-  "version": "0.16.0",
-  "notes": "v0.16.0 Pre-release (Jan 18, 2026)",
-  "pub_date": "2026-01-18T15:30:00Z",
+  "version": "2.0.0",
+  "notes": "v2.0.0 Pre-release (May 17, 2026)",
+  "pub_date": "2026-05-17T15:30:00Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/AfterDLifex/afterBoxV2_release/releases/download/v0.16.0/Todo-Tracker_0.16.0_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRV3hucmZhRnBLaWJNNlVGMVhiSkpXVlUzWExUYThVQllLY0RFdzk2UkhaOEsrYjhTcDdKOElqeVFVQ3hicnc0OWphOHJNeDg1VFdXcTBhS21jV2VGbUhnZXdlcGdGRXdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzY4NzU2MTIyCWZpbGU6VG9kby1UcmFja2VyXzAuMTYuMF94NjQtc2V0dXAuZXhlCm5ZZXFVcHlTeXFTSjY1NVc5QjVLQ3dzUGlVNmZHclk4VGQ5WFJwbVprQTJwajdsWG8zNjRaK3ZEZjRCMFZFenpwQnRZZG1lYU82Q1FsTEtkdm5TRURnPT0K"
+      "url": "https://github.com/AfterDLifex/afterBoxV2_release/releases/download/v2.0.0/Todo-Tracker_2.0.0_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbElTVDQyM3hrUUpmQjhSSm9LN2NqSk1VbFc1WWJKRkI3NWhjek80S0hUUy9mM1puYzdhQnVKaTZDSWYzcHdqUDZHNGoreE9BQ0pYd29Ba2xCYjNQWGhRQ0hWbnFzZ3dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzc5MDIyNTUwCWZpbGU6QWZ0ZXJib3hfMi4wLjBfeDY0LXNldHVwLmV4ZQpjQmJZM0lXeGJPSThlZVI5Q2I3S0dBd3duVDF6dWRTbGtZa3lmeGJBZlBBOEFCVUJCRnhPZUdqVVNZK2ZNU1ZSM2FZTElmWW1Cd0x2Ykx0UHpJbXBDUT09Cg=="
     }
   }
 }
