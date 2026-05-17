@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "notes": "v2.0.0 Pre-release (May 17, 2026)",
+  "notes": "# 🚀 AfterboxV2 — v2.0.0 Pre-release (May 17, 2026)\n\n## ✨ Highlights\n- Added installation mode support\n- Added dynamic theme system\n- Improved split-screen webview experience\n- Added analytics dashboard and tracking\n- Added cross-platform auto updater support\n- Added persistent storage backend\n- Added settings panel and browser controls\n- Improved sidebar and site management architecture\n\n## 🎨 UI & Design Improvements\n- Improved theme preview styling\n- Fixed multiple design inconsistencies\n- Improved add-site modal styling\n- Improved webview header controls\n- Enhanced icon rendering and catalog previews\n\n## 🌐 Webview & Site Management\n- Added split-screen webview container\n- Improved browser controls\n- Added dedicated sites module\n- Improved service layer architecture\n- Enhanced webview management flow\n\n## ⚙️ Stability & Fixes\n- Fixed scroll issues\n- Fixed maximize window issues\n- Fixed version handling problems\n- Fixed SCSS issues in modals\n- Fixed add-site modal visibility\n- Fixed site catalog icon preview bugs\n- Removed debugger code\n\n## 📦 Technical Improvements\n- Improved Tauri v2 compatibility\n- Added signing configuration support\n- Improved component structure and scalability\n- Enhanced desktop app responsiveness and stability\n\n❤️ Thank you for testing AfterboxV2.",
   "pub_date": "2026-05-17T15:30:00Z",
   "platforms": {
     "windows-x86_64": {
