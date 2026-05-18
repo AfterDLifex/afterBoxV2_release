@@ -1,11 +1,11 @@
 {
-  "version": "2.0.0",
-  "notes": "# 🚀 AfterboxV2 — v2.0.0 Pre-release (May 17, 2026)\n\n## ✨ Highlights\n- Added installation mode support\n- Added dynamic theme system\n- Improved split-screen webview experience\n- Added analytics dashboard and tracking\n- Added cross-platform auto updater support\n- Added persistent storage backend\n- Added settings panel and browser controls\n- Improved sidebar and site management architecture\n\n## 🎨 UI & Design Improvements\n- Improved theme preview styling\n- Fixed multiple design inconsistencies\n- Improved add-site modal styling\n- Improved webview header controls\n- Enhanced icon rendering and catalog previews\n\n## 🌐 Webview & Site Management\n- Added split-screen webview container\n- Improved browser controls\n- Added dedicated sites module\n- Improved service layer architecture\n- Enhanced webview management flow\n\n## ⚙️ Stability & Fixes\n- Fixed scroll issues\n- Fixed maximize window issues\n- Fixed version handling problems\n- Fixed SCSS issues in modals\n- Fixed add-site modal visibility\n- Fixed site catalog icon preview bugs\n- Removed debugger code\n\n## 📦 Technical Improvements\n- Improved Tauri v2 compatibility\n- Added signing configuration support\n- Improved component structure and scalability\n- Enhanced desktop app responsiveness and stability\n\n❤️ Thank you for testing AfterboxV2.",
-  "pub_date": "2026-05-17T15:30:00Z",
+  "version": "2.0.1",
+  "notes": "".
+  "pub_date": "2026-05-18T08:30:00Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/AfterDLifex/afterBoxV2_release/releases/download/v2.0.0/Afterbox_2.0.0_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbElTVDQyM3hrUU9FdEdmNjFHRHRYNjRhZVpNNkU0bHdoZ1RFd3lpSmhNZFlZTys4S1VYLzVvekEzNEVReGpDNE1yMFhoaVRIWWtRNEdBZjBHZWg3QzlQZzVObDA0RUFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzc5MDQzMjgyCWZpbGU6QWZ0ZXJib3hfMi4wLjBfeDY0LXNldHVwLmV4ZQptQ21IMWcrWEpvZDVNdktLMWRnSXlxckNRN1FXTVJsYmNCTGt2RDFNM2p6RHZqd29LMURZKzVyY0JzcS9uODBRbzhvcVozQzhwRS9ibzhDYk5TRGFEUT09Cg=="
+      "url": "https://github.com/AfterDLifex/afterBoxV2_release/releases/download/v2.0.1/Afterbox_2.0.1_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbElTVDQyM3hrUUQvR3lyVkxGWjVsS0tDUkFQL21ZYVA4MWIxYjlSSk0yQk1QUlo0YlpScHZ6dit0ZzExZmVGc1lJWDRZVzFMbFA2ZmtJa2hXT0x5bDdqVHZXaW55bmdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzc5MDcxNzE0CWZpbGU6QWZ0ZXJib3hfMi4wLjFfeDY0LXNldHVwLmV4ZQpZNzZqcWJyTXFpVzBJT1hEWm1qdjVCYTBnZjFZMzZDZGdFUjduUmxYV1ZJRThNRDRDUjc5T1ozbFR1RDlzUFRPSzE1NmtZN0g0VmNIcjV2R1VJWUhEZz09Cg=="
     }
   }
 }
